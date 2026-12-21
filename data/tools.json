@@ -1,7 +1,7 @@
 {
   "keyword": "how to build your first ai workflow",
   "title": "How to build your first AI workflow: tools and a small working process",
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-21",
   "capabilityChecks": [
     {
       "key": "visualGraph",
@@ -84,11 +84,11 @@
         "imageTools": null
       },
       "live": {
-        "stars": 214175,
-        "lastPush": "2026-12-15T01:13:32Z",
-        "latestRelease": "n8n@3.5.8",
-        "latestReleaseDate": "2026-12-14",
-        "checkedAt": "2026-12-15"
+        "stars": 214852,
+        "lastPush": "2026-12-21T15:39:33Z",
+        "latestRelease": "n8n@3.6.8",
+        "latestReleaseDate": "2026-12-18",
+        "checkedAt": "2026-12-21"
       }
     },
     {
@@ -118,11 +118,11 @@
         "imageTools": null
       },
       "live": {
-        "stars": 55616,
+        "stars": 55626,
         "lastPush": "2026-08-13T12:38:19Z",
         "latestRelease": "flowise@3.1.4",
         "latestReleaseDate": "2026-07-29",
-        "checkedAt": "2026-12-15"
+        "checkedAt": "2026-12-21"
       }
     },
     {
@@ -186,11 +186,11 @@
         "imageTools": true
       },
       "live": {
-        "stars": 151349,
-        "lastPush": "2026-12-15T01:53:09Z",
+        "stars": 152304,
+        "lastPush": "2026-12-21T14:11:41Z",
         "latestRelease": "v0.49.0",
         "latestReleaseDate": "2026-12-15",
-        "checkedAt": "2026-12-15"
+        "checkedAt": "2026-12-21"
       }
     }
   ]
